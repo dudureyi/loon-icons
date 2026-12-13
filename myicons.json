@@ -1,25 +1,29 @@
-
 {
   "name": "Dudureyi Icons",
   "icons": [
     {
       "name": "yjb.png",
-      "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/养基宝.png"
-    }, {
-  "name": "ddby.png",
-  "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/蛋蛋不语.png"
-    }, {
-    "name": "Apple Store.png",
-  "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/Apple Store.png"
-    },{
-  "name": "rex.png",
-  "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/rex.png"
-    },{
-  "name": "rex2.png",
-  "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/rex2.png"
-   },{
-  "name": "yd.png",
-  "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/中国移动.png"
+      "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/%E5%85%BB%E5%9F%BA%E5%AE%9D.png"
+    },
+    {
+      "name": "ddby.png",
+      "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/%E8%9B%8B%E8%9B%8B%E4%B8%8D%E8%AF%AD.png"
+    },
+    {
+      "name": "Apple Store.png",
+      "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/Apple%20Store.png"
+    },
+    {
+      "name": "rex.png",
+      "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/rex.png"
+    },
+    {
+      "name": "rex2.png",
+      "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/rex2.png"
+    },
+    {
+      "name": "yd.png",
+      "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8.png"
     }
   ]
 }
