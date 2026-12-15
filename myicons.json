@@ -80,6 +80,10 @@
     {
       "name": "iTunes.png",
       "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/iTunes.png"
+    },
+    {
+      "name": "boxjs.png",
+      "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/boxjs.png"
     }
   ]
 }
