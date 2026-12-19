@@ -88,6 +88,10 @@
     {
       "name": "gd.png",
       "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE.png"
+    },
+    {
+      "name": "knockout.png",
+      "url": "https://raw.githubusercontent.com/dudureyi/loon-icons/main/knockout.png"
     }
   ]
 }
